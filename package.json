@@ -1,0 +1,45 @@
+{
+  "name": "untaint",
+  "version": "0.1.0",
+  "description": "Zero-LLM indirect prompt-injection firewall, Unicode steganography decoder, hidden-channel scanner, and diff/PR sanitizer for AI coding agents.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "untaint": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "test": "npm run build && tsc -p tsconfig.test.json && node --test dist-test/test/*.test.js"
+  },
+  "keywords": [
+    "prompt-injection",
+    "ai-security",
+    "ai-agents",
+    "agent-skills",
+    "unicode-steganography",
+    "trojan-source",
+    "sanitizer",
+    "sarif",
+    "static-analysis",
+    "cli",
+    "typescript"
+  ],
+  "author": "md1qamar",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.8.0"
+  }
+}

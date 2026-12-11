@@ -1,0 +1,5 @@
+# Adversarial test, benchmark, and verified demo output fixtures
+src/bench.ts
+src/demo.ts
+test/
+README.md
